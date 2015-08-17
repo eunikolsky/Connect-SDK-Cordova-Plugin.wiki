@@ -1,0 +1,49 @@
+= iOS APIs 1.3.1...dev
+
+== Capabilities!
+
+* the plugin doesn't provide constants for capabilities; they may be different on both platforms.
+
+== ConnectableDevice
+
+* ConnectableDevicePairingLevel enum removed. (see DeviceService)
+* -setPairingType: added.
+
+== DiscoveryManager
+
+* pairingLevel type changed: ConnectableDevicePairingLevel => DeviceServicePairingLevel.
+
+== DiscoveryProvider
+
+* -pauseDiscovery and -resumeDiscovery added.
+
+== ImageInfo, MediaInfo, MediaLaunchObject, SubtitleInfo, PlayListControl
+
+* classes created.
+
+== MediaControl
+
+* metadata + subscription added.
+
+== MediaPlayer
+
+* playlist capability
+* loop capability
+* subtitle capabilities
+* displayImageWithMediaInfo:, playMediaWithMediaInfo:, closeMedia: added
+
+== WebAppLauncher
+
+* pinning capability and methods added
+
+== DeviceService
+
+* DeviceServicePairingLevel created. (see ConnectableDevice)
+
+== LaunchSession
+
+* launchSessionFromJSONObject: added.
+
+== WebAppSession
+
+* implements PlayListControl now.
